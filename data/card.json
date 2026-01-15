@@ -1,0 +1,21 @@
+[
+    {
+      "id": 1,
+      "title": "Total Users",
+      "number": 1245,
+      "description": "Represents the total number of users currently registered on the platform."
+    },
+    {
+      "id": 2,
+      "title": "Active Sessions",
+      "number": 312,
+      "description": "Shows the number of users actively using the application at this moment."
+    },
+    {
+      "id": 3,
+      "title": "Completed Orders",
+      "number": 856,
+      "description": "Indicates the total count of successfully completed orders so far."
+    }
+  ]
+  

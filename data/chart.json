@@ -1,0 +1,44 @@
+[
+  {
+    "month": "Jan",
+    "users": 200,
+    "sessions": 80,
+    "orders": 120,
+    "userGrowth": 0
+  },
+  {
+    "month": "Feb",
+    "users": 350,
+    "sessions": 140,
+    "orders": 260,
+    "userGrowth": 75.0
+  },
+  {
+    "month": "Mar",
+    "users": 500,
+    "sessions": 190,
+    "orders": 420,
+    "userGrowth": 42.9
+  },
+  {
+    "month": "Apr",
+    "users": 650,
+    "sessions": 240,
+    "orders": 580,
+    "userGrowth": 30.0
+  },
+  {
+    "month": "May",
+    "users": 900,
+    "sessions": 300,
+    "orders": 720,
+    "userGrowth": 38.5
+  },
+  {
+    "month": "Jun",
+    "users": 1245,
+    "sessions": 312,
+    "orders": 856,
+    "userGrowth": 38.3
+  }
+]

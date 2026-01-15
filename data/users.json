@@ -1,0 +1,38 @@
+[
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@example.com",
+      "status": "Active",
+      "orders": 12
+    },
+    {
+      "id": 2,
+      "name": "Amit Verma",
+      "email": "amit.verma@example.com",
+      "status": "Inactive",
+      "orders": 4
+    },
+    {
+      "id": 3,
+      "name": "Neha Singh",
+      "email": "neha.singh@example.com",
+      "status": "Active",
+      "orders": 9
+    },
+    {
+      "id": 4,
+      "name": "Priya Patel",
+      "email": "priya.patel@example.com",
+      "status": "Active",
+      "orders": 15
+    },
+    {
+      "id": 5,
+      "name": "Karan Mehta",
+      "email": "karan.mehta@example.com",
+      "status": "Pending",
+      "orders": 2
+    }
+  ]
+  
