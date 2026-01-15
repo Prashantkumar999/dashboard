@@ -1,0 +1,30 @@
+[
+    {
+      "id": "prop_001",
+      "name": "Downtown Residential Complex",
+      "location": "Portland, OR",
+      "status": "Awaiting Your Decision",
+      "proposalVersion": "v1",
+      "sentDate": "2024-11-21",
+      "action": "Review Proposal"
+    },
+    {
+      "id": "prop_002",
+      "name": "Riverside Apartment Building",
+      "location": "Denver, CO",
+      "status": "Under Review",
+      "proposalVersion": "v1",
+      "sentDate": "2024-11-12",
+      "action": "View Details"
+    },
+    {
+      "id": "prop_003",
+      "name": "Metropolitan Office Space",
+      "location": "Seattle, WA",
+      "status": "Approved",
+      "proposalVersion": "v1",
+      "sentDate": "2024-11-02",
+      "action": "View Details"
+    }
+  ]
+  

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "totalProperties",
+    "title": "Total Properties",
+    "count": 3,
+    "label": "Properties under management"
+  },
+  {
+    "id": "awaitingDecision",
+    "title": "Awaiting Decision",
+    "count": 1,
+    "label": "Proposals pending your action"
+  },
+  {
+    "id": "approved",
+    "title": "Approved",
+    "count": 1,
+    "label": "Active agreements"
+  },
+  {
+    "id": "underReview",
+    "title": "Under Review",
+    "count": 1,
+    "label": "Revisions being prepared"
+  }
+]
